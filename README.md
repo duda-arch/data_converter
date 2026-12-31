@@ -30,11 +30,18 @@ python3 -m src.main
 
 No Windows, o instalador oficial do Python já vem com o Tkinter.
 
+## Testes
+
+```bash
+python3 -m unittest
+```
+
 ## Estrutura
 
 ```
 src/
   main.py             interface gráfica (Tkinter)
   classConversion.py  funções de conversão
+tests/                testes das conversões
 assets/               imagens da interface
 ```
